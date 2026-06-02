@@ -33,10 +33,7 @@ feature_cols = None
 explainer = None
 
 GROQ_API_URL = "https://api.groq.com/openai/v1/chat/completions"
-GROQ_API_KEY = os.environ.get(
-    "GROQ_API_KEY",
-    "REDACTED_GROQ",
-)
+GROQ_API_KEY = os.environ.get("GROQ_API_KEY", "")
 GROQ_MODEL = "openai/gpt-oss-120b"
 
 
