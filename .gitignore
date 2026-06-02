@@ -1,0 +1,8 @@
+node_modules/
+Frontend/package-lock.json
+Backend/package-lock.json
+Admin-Dashboard/package-lock.json
+venv/
+.venv/
+# *.pkl
+__pycache__/

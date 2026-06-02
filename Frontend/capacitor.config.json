@@ -1,0 +1,7 @@
+{
+  "appId": "com.carematrix.app",
+  "appName": "CareMatrix",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "server": {}
+}

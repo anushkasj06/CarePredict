@@ -1,0 +1,54 @@
+INFO:root:Session ID: session_1771700884363_txak1snmg, User Query: hi, Model: llama-3.3-70b-versatile
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: session_1771700884363_txak1snmg, AI Response: I'm here to help with any health concerns or questions you might have.
+INFO:root:Session ID: session_1771700884363_txak1snmg, User Query: i want breading issue, Model: llama-3.3-70b-versatile
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:root:Session ID: session_1771700884363_txak1snmg, AI Response: Breathing issues can be caused by a variety of factors, and it's essential to identify the underlying cause to receive proper treatment. Based on the available medical context, some possible causes of breathing problems include:
+
+* Infections, such as pneumonia or chest infections
+* Asthma and allergies, which can trigger allergic reactions and breathing difficulties
+* Chronic conditions, such as heart failure, lung cancer, or scarring of the lung tissue
+* Panic attacks or anxiety, which can cause rapid or deep breathing
+* Idiopathic pulmonary fibrosis, a condition that causes scarring of the lungs
+* Blood clots in the lungs or air leakage around the lungs
+
+If you are experiencing shortness of breath, you may also have other symptoms, such as:
+* Coughing
+* Fever
+* Chest pain or tightness
+* Difficulty breathing or feeling like you can't get enough air
+
+To diagnose breathing problems, your doctor may order tests, such as:
+* Chest X-ray
+* Electrocardiogram (ECG)
+* Allergy tests to determine what triggers your reaction
+* Measurement of your breathing and oxygen level in your blood
+
+Treatment for breathing problems depends on the underlying cause and may include:
+* Medications, such as prescription medicine or over-the-counter medication
+* Oxygen therapy to help with breathing
+* Home remedies, such as avoiding triggers and using inhalers
+
+If you are experiencing sudden or severe breathing difficulties, it's essential to seek immediate medical attention. This is especially important if you have:
+* Chest pain or pressure
+* Severe difficulty breathing
+* A fever over 102°F (39°C)
+* A cough with yellow or green mucus
+* Blood in your mucus or cough
+
+Remember, this information is for educational purposes only, and it's essential to consult a qualified healthcare professional for personal medical advice. They can help you determine the underlying cause of your breathing issues and develop a treatment plan that's right for you.
+
+---
+\U0001f310 **Web Sources:**
+  1. https://www.webmd.com/lung/breathing-problems-causes-tests-treatments
+  2. https://www.hopkinsmedicine.org/health/conditions-and-diseases/shortness-of-breath
+  3. https://www.nhsinform.scot/illnesses-and-conditions/lungs-and-airways/shortness-of-breath/
+INFO:root:Session ID: session_1771701236275_n149sr4zt, User Query: I want to book an appointment, Model: llama-3.3-70b-versatile
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 200 OK"
+INFO:httpx:HTTP Request: POST https://api.groq.com/openai/v1/chat/completions "HTTP/1.1 400 Bad Request"
+ERROR:root:Error in chat: Error code: 400 - {'error': {'message': 'tool call validation failed: parameters for tool RagJudge did not match schema: errors: [`/sufficient`: expected boolean, but got string]', 'type': 'invalid_request_error', 'code': 'tool_use_failed', 'failed_generation': '<function=RagJudge>{"sufficient": "false"}</function>'}}

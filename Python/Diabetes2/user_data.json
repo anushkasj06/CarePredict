@@ -1,0 +1,42 @@
+{
+    "user_001": {
+        "name": "John Doe",
+        "age": 55,
+        "height": 165,
+        "weight": 85,
+        "pregnancies": 3,
+        "family_diabetes": true,
+        "blood_pressure_sys": 135,
+        "blood_pressure_dia": 90
+    },
+    "user_002": {
+        "name": "Jane Smith",
+        "age": 45,
+        "height": 170,
+        "weight": 70,
+        "pregnancies": 2,
+        "family_diabetes": false,
+        "blood_pressure_sys": 120,
+        "blood_pressure_dia": 80
+    },
+    "user_003": {
+        "name": "Bob Johnson",
+        "age": 62,
+        "height": 175,
+        "weight": 90,
+        "pregnancies": 0,
+        "family_diabetes": true,
+        "blood_pressure_sys": 140,
+        "blood_pressure_dia": 95
+    },
+    "user_004": {
+        "name": "Alice Brown",
+        "age": 35,
+        "height": 162,
+        "weight": 58,
+        "pregnancies": 1,
+        "family_diabetes": false,
+        "blood_pressure_sys": 110,
+        "blood_pressure_dia": 70
+    }
+}

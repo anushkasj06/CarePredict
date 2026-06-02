@@ -1,0 +1,256 @@
+.bluetooth-setup {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+}
+
+.setup-container {
+  background: white;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.3);
+  max-width: 600px;
+  width: 100%;
+  overflow: hidden;
+}
+
+.setup-header {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.setup-icon {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.setup-header h1 {
+  margin: 10px 0;
+  font-size: 32px;
+  font-weight: 600;
+}
+
+.setup-header p {
+  margin: 5px 0;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.setup-content {
+  padding: 40px 30px;
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.setup-step {
+  width: 100%;
+  text-align: center;
+}
+
+.setup-step.initial .step-description,
+.setup-step.initial h2 {
+  margin-bottom: 30px;
+}
+
+.step-description h2 {
+  color: #333;
+  font-size: 24px;
+  margin-bottom: 15px;
+}
+
+.step-description p {
+  color: #666;
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.setup-step.enabling,
+.setup-step.enabled {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.setup-step h2 {
+  color: #333;
+  margin: 20px 0 10px;
+}
+
+.setup-step p {
+  color: #666;
+  font-size: 14px;
+}
+
+.spinner {
+  font-size: 48px;
+  animation: spin 2s linear infinite;
+  color: #667eea;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.success-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.check-mark {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #4caf50;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 40px;
+  font-weight: bold;
+}
+
+.error-message {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+}
+
+.error-icon {
+  font-size: 60px;
+}
+
+.error-message h2 {
+  color: #d32f2f;
+  margin: 10px 0;
+}
+
+.error-message p {
+  color: #666;
+  font-size: 14px;
+  max-width: 400px;
+}
+
+.btn-large {
+  padding: 12px 40px;
+  font-size: 16px;
+  min-width: 250px;
+}
+
+.setup-footer {
+  background: #f5f5f5;
+  padding: 30px;
+  border-top: 1px solid #eee;
+}
+
+.setup-footer h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.setup-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.setup-footer li {
+  color: #666;
+  padding: 8px 0;
+  font-size: 14px;
+}
+
+.setup-footer li:before {
+  content: '✓ ';
+  color: #4caf50;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+button.btn-primary,
+button.btn-secondary {
+  padding: 12px 24px;
+  font-size: 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+button.btn-primary {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+button.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+}
+
+button.btn-primary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+button.btn-secondary {
+  background: #f0f0f0;
+  color: #333;
+}
+
+button.btn-secondary:hover {
+  background: #e0e0e0;
+}
+
+.button-group {
+  display: flex;
+  gap: 15px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+@media (max-width: 600px) {
+  .setup-container {
+    margin: 20px;
+  }
+
+  .setup-header {
+    padding: 30px 20px;
+  }
+
+  .setup-icon {
+    font-size: 36px;
+  }
+
+  .setup-header h1 {
+    font-size: 24px;
+  }
+
+  .setup-content {
+    padding: 30px 20px;
+  }
+
+  .btn-large {
+    min-width: 200px;
+    padding: 10px 30px;
+    font-size: 14px;
+  }
+}

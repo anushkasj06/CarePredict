@@ -1,0 +1,4 @@
+account 0 - admin
+account 1 - patient
+account 2 - clinic
+account 3 - patient2(yash)

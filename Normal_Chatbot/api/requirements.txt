@@ -1,0 +1,16 @@
+langchain
+langchain-groq
+langchain-core
+langchain_community
+langgraph 
+langsmith
+langchain_chroma
+langchain_tavily
+langchain-huggingface
+docx2txt
+pypdf
+python-multipart
+fastapi
+uvicorn
+pydantic
+python-dotenv
